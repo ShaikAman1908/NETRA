@@ -37,6 +37,22 @@ button{
     /* 👆Cursor Pointer means that the cursor turns into hand when hovered on this button */
 }
 /* 👆👆This is for the Dispatch Mission button styles */
+button:hover{
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(65, 71, 234, 0.2),
+            transparent 75%
+        ),
+        #455bee;
+
+        box-shadow:
+        0 0 20px rgba(110, 103, 190, 0.12),
+        0 8px 25px rgba(0, 0, 0, 0.25); 
+
+        color: #072242;
+        padding: 15px 30px;        
+}
 
 
 
@@ -168,19 +184,19 @@ nav a:hover{
 
 
     
-     /* background:
+        background:
         radial-gradient(
             circle at top left,
-            rgba(166, 112, 255, 0.20),
+            rgba(107, 112, 254, 0.2),
             transparent 75%
         ),
-        #150f2a;
+        #1a2047;
 
-    box-shadow:
-        0 0 20px rgba(166, 112, 255, 0.12),
+        box-shadow:
+        0 0 20px rgba(117, 105, 249, 0.12),
         0 8px 25px rgba(0, 0, 0, 0.25); 
         
-        👆👆⭐This is for better transformation of the boxes*/
+        /*👆👆⭐This is for better transformation of the boxes*/
 }
 
 .kpi-card span{
