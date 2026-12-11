@@ -78,3 +78,23 @@ updateKPI();
 
 
 
+function renderFleet(rovers){
+    const fleetBody = document.getElementById("fleet-body");
+    fleetBody.innerHTML = ""; // Clear existing rows
+
+    for(let rover of rovers){
+        const row = document.createElement("tr");
+        row.innerHTML = `<td>${rover.id}</td>
+                         <td>${rover.zone}</td>
+                         <td>${rover.status}</td>
+                         <td>${rover.battery} %</td>
+                         <td>${rover.temperature} °C</td>`
+
+        fleetBody.appendChild(row);
+        
+    }
+}
+
+renderFleet(rovers);
+
+

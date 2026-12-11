@@ -18,7 +18,7 @@
                 <p>ROBOT MISSION CONTROL</p>
             </div>
         </div>
-        
+
         <nav>
 
             <a href="#dashboard">Dashboard</a>
@@ -40,12 +40,12 @@
         <!-- For button tag, we must keep the id and the name/type by default -->
     </header>
 
-    
+
 
 
     <main class="page">
         <!-- KPI CARDS -->
-         <section class="kpi-grid">
+        <section class="kpi-grid">
 
             <article class="kpi-card">
                 <span>ROVERS ONLINE</span>
@@ -71,13 +71,52 @@
                 <p>Total Simulated Distance</p>
             </article>
 
-         </section>
+        </section>
+
+        <section id="dashboard" class="section-heading">
+            <div>
+                <h2>Fleet Overview</h2>
+                <p>Monitor all campus rover activities</p>
+            </div>
+            <span class="live-tag">LIVE MONITORING</span>
+        </section>
+
+        <section class="panel" id="fleet">
+            <div class="panel-title">
+                <div>
+                    <h2>Fleet Management</h2>
+                    <p>Campus Rover Information</p>
+                </div>
+                <input type="search" id="rover-search" placeholder="Search Rover ID..." />
+            </div>
+
+            <div class="table-container">
+                <table id="fleet-table">
+
+                    <thead>
+                        <tr>
+                            <th>Rover ID</th>
+                            <th>Zone</th>
+                            <th>Status</th>
+                            <th>Battery</th>
+                            <th>Temperature</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="fleet-body">
+                        <!-- Table rows will be dynamically generated here -->
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
     </main>
-    
 
-    <script src="/NETRA Project/ScriptNetra.js"></script>
 
-    
+    <script src="\ScriptNetra.js"></script>
+
+
 </body>
 
 </html>
