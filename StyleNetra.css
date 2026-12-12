@@ -311,3 +311,25 @@ th{
 td{
     color: #dce8f8;
 }
+
+
+
+.dashboard-grid{
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.rover-image{
+    width: 500px;
+}
+
+footer{
+    background: #111f34;
+    border-top: 1px solid #2a3d59;
+    color: #91a8c5;
+    text-align: center;
+    padding: 20px 4%;
+    font-size: 17px;
+}
